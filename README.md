@@ -1,0 +1,1 @@
+<!-- A cloud-native, serverless expense tracking API built with .NET 9 Minimal API and deployed on AWS Lambda. It features user authentication via Amazon Cognito, expense management with CRUD operations, receipt uploads to S3, and data storage in Amazon RDS (MySQL) -->
